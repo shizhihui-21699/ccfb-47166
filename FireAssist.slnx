@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FireAssist.Agent/FireAssist.Agent.csproj" />
+    <Project Path="src/FireAssist.Core/FireAssist.Core.csproj" />
+    <Project Path="src/FireAssist.MockModel/FireAssist.MockModel.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "FireAssist.MockModel/1.0.0": {
+        "dependencies": {
+          "FireAssist.Core": "1.0.0"
+        },
+        "runtime": {
+          "FireAssist.MockModel.dll": {}
+        }
+      },
+      "FireAssist.Core/1.0.0": {
+        "runtime": {
+          "FireAssist.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FireAssist.MockModel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FireAssist.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

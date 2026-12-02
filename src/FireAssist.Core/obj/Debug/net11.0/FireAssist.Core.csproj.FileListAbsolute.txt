@@ -1,0 +1,13 @@
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/bin/Debug/net11.0/FireAssist.Core.deps.json
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/bin/Debug/net11.0/FireAssist.Core.dll
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/bin/Debug/net11.0/FireAssist.Core.pdb
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.AssemblyInfoInputs.cache
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.AssemblyInfo.cs
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.csproj.CoreCompileInputs.cache
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.sourcelink.json
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.dll
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/refint/FireAssist.Core.dll
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssist.Core.pdb
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/ref/FireAssist.Core.dll
+/Users/shizhihui/ccfb/runs/47166/workspace/src/FireAssist.Core/obj/Debug/net11.0/FireAssi.7E892F77.Up2Date

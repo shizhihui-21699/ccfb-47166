@@ -1,0 +1,13 @@
+{
+  "building": "和盛物业综合楼",
+  "floor": "3F",
+  "units": [
+    { "id": "R301", "name": "综合办公室", "usage": "office",          "x": 0,  "y": 0,  "w": 12, "h": 8, "hasHydrant": true,  "hasSuppression": false },
+    { "id": "R302", "name": "会议室",     "usage": "meeting 会议",    "x": 12, "y": 0,  "w": 8,  "h": 8, "hasHydrant": true,  "hasSuppression": false },
+    { "id": "R303", "name": "配电房",     "usage": "electrical_room", "x": 0,  "y": 8,  "w": 6,  "h": 6, "hasHydrant": false, "hasSuppression": false },
+    { "id": "R304", "name": "档案室",     "usage": "archive",         "x": 6,  "y": 8,  "w": 6,  "h": 6, "hasHydrant": true,  "hasSuppression": false },
+    { "id": "R305", "name": "职工厨房",   "usage": "kitchen",         "x": 12, "y": 8,  "w": 8,  "h": 6, "hasHydrant": true,  "hasSuppression": false },
+    { "id": "R306", "name": "设备机房",   "usage": "datacenter 机房", "x": 0,  "y": 14, "w": 8,  "h": 6, "hasHydrant": true,  "hasSuppression": true },
+    { "id": "R307", "name": "内走廊",     "usage": "corridor",        "x": 8,  "y": 14, "w": 12, "h": 6, "hasHydrant": true,  "hasSuppression": false }
+  ]
+}
